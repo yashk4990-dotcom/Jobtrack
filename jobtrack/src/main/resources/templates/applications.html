@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>My Applications - JobTrack</title>
+</head>
+<body>
+
+<h1>My Job Applications</h1>
+
+<a th:href="@{/applications/add}">+ Add New Application</a>
+
+<br><br>
+
+<table border="1" cellpadding="10">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Company Name</th>
+        <th>Job Role</th>
+        <th>Status</th>
+        <th>Applied Date</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    <tr th:each="job : ${applications}">
+        <td th:text="${job.id}"></td>
+        <td th:text="${job.companyName}"></td>
+        <td th:text="${job.jobRole}"></td>
+        <td th:text="${job.status}"></td>
+        <td th:text="${job.appliedDate}"></td>
+    </tr>
+    </tbody>
+</table>
+
+</body>
+</html>

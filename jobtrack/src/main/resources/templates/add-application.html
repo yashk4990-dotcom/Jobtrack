@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Add Job Application - JobTrack</title>
+</head>
+<body>
+
+<h1>Add Job Application</h1>
+
+<form th:action="@{/applications/save}"
+      th:object="${jobApplication}"
+      method="post">
+
+    <label>Company Name:</label>
+    <input type="text" th:field="*{companyName}" required>
+    <br><br>
+
+    <label>Job Role:</label>
+    <input type="text" th:field="*{jobRole}" required>
+    <br><br>
+
+    <label>Status:</label>
+    <select th:field="*{status}">
+        <option value="Applied">Applied</option>
+        <option value="Interview">Interview</option>
+        <option value="Selected">Selected</option>
+        <option value="Rejected">Rejected</option>
+    </select>
+    <br><br>
+
+    <label>Applied Date:</label>
+    <input type="date" th:field="*{appliedDate}" required>
+    <br><br>
+
+    <button type="submit">Save Application</button>
+
+</form>
+
+<br>
+<a th:href="@{/applications}">View Applications</a>
+
+</body>
+</html>

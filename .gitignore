@@ -1,0 +1,27 @@
+
+# React / Node
+node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# Spring Boot / Maven
+jobtrack/target/
+jobtrack/.env
+jobtrack/.env.*
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+# Keep database credentials private
+jobtrack/src/main/resources/application.properties
+# Debug files
+jobtrack/startup-error.txt
